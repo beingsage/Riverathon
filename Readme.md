@@ -1,3 +1,64 @@
+https://nmcg.nic.in/whatsnew.aspx
+
+             (((((( Interaction, simulate, predict )))))
+                          Source Delta Tributaries 
+
+Simulate complete river - physical, chemical  ( inorganic (chemicals interactions ), organic (flora and fauna))
+(((((( Interaction, simulate, predict )))))
+
+Simulate  banks - physical,  chemical ( inorganic (chemicals interactions), organic (flora and fauna))
+(((((( Interaction, simulate, predict )))))
+
+Simulate  floodplains -  physical,  chemical ( inorganic (chemicals interactions ), organic (flora and fauna))
+(((((( Interaction, simulate, predict )))))
+
+
+
+
+https://youtube.com/@geocraftsmann?si=gxxYN6q1zQ-Vyonq
+
+
+
+
+
+APIs expose : 
+
+
+
+ArcGIS, QGIS, HEC-RAS, ENVI LiDAR, Pix4D, 
+Bentley Context Capture, and AI/ML platforms.
+
+Yes, a multi-technology approach is encouraged (e.g., satellite data, IoT, community survey 
+inputs)
+
+Pre-Hackathon Webinars and Workshops*
+
+Introduction to LiDAR Technology: Basic understanding of how LiDAR works and its applications in river and environmental management.
+
+Understanding River Ecology: Insights into the ecological importance of rivers and the challenges they face.
+
+Data Analytics and Visualization Tools: Workshops on using software and tools to process and analyse LiDAR data.
+
+*Titles are tentative and subject to change
+
+
+Cfd simulation
+https://youtu.be/rhUXWMbYTLM?feature=shared https://youtu.be/jutQyC8wucw?si=vWWn0cPbqoPHGEtn
+https://youtu.be/Qjl_LLqSBhY?si=ucGQziQFa97qPKtR
+https://youtu.be/nyvz7OIhxQ8?si=ku5yvoJfjwIsTM4h
+
+
+
+
+
+
+
+
+
+
+
+
+
 Absolutely — here’s a curated list of 20 high-impact, credible, and recent research papers and journals focused on the River Ganga’s water quality, ecosystem health, pollution, management, hydrology, and related topics. I’ve included titles, journal names, dates, and direct links where available:
 
 
